@@ -1,8 +1,7 @@
 # 📝 Assignment 04: How Screen Builds Every Color?
 
-**Student Name:** [Your Name / e.g., Kyaw Kyaw]
-**Date:** [YYYY-MM-DD]
-
+**Student Name:** Bhone Myat Paing
+**Date:** 2026-8-9
 ---
 
 ### Task 1. Concept Questions
