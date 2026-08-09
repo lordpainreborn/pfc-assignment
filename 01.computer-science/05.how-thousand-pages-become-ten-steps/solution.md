@@ -1,7 +1,7 @@
 # 📝 Solution: How Thousand Pages Become Ten Steps?
 
-**Student Name:** [Your Name / e.g., Kyaw Kyaw]
-**Date:** [YYYY-MM-DD]
+**Student Name:**  Bhone Myat Paing
+**Date:** 2026-8-9
 
 ---
 
